@@ -1,0 +1,33 @@
+[project]
+name = "fastapi-auth-api"
+version = "0.1.0"
+description = "Production-ready FastAPI authentication API with PostgreSQL, SQLAlchemy, Alembic, JWT, and OTP flows."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.13.2",
+    "bcrypt>=4.1.3",
+    "email-validator>=2.2.0",
+    "fastapi>=0.111.0",
+    "passlib[bcrypt]>=1.7.4",
+    "psycopg[binary]>=3.2.1",
+    "pydantic-settings>=2.3.4",
+    "python-dotenv>=1.0.1",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.9",
+    "sqlalchemy>=2.0.31",
+    "twilio>=9.2.3",
+    "uvicorn[standard]>=0.30.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.5.5",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
